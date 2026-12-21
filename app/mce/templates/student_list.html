@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>cadent list</h1>
+    <table border="2">
+        <tr>
+            <th>name</th>
+            <th>
+                age
+            </th>
+            <th>email</th>
+            <th>phone.no</th>
+            <th>address</th>
+            <th>Actions</th>
+        </tr>
+        {% for student in cadents %}
+        <tr>
+            <td>{{ student.name }}</td>
+            <td>{{ student.age }}</td>
+            <td>{{ student.email }}</td>
+            <td>{{ student.phonenumber }}</td>
+            <td>{{ student.address }}</td>
+            <td>
+                <a href="{% url 'student_update' student.id %}">edit</a>
+                <a href="{% url 'student_delete' student.id %}">delete</a>
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+<button>
+    <a href="{% url 'student_create' %}">add student</a>
+</button>
+</body>
+</html>

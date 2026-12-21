@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>conform delete cadenet</title>
+</head>
+<body>
+    <h1>
+        confrom delete your details
+    </h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi incidunt exercitationem excepturi, voluptatum similique soluta blanditiis. Nisi incidunt fuga blanditiis autem, aperiam deserunt nostrum, unde amet, fugiat corrupti animi cum!</p>
+    <form method="post">
+        {% csrf_token %}
+        <button type="submit">yes,delete</button>
+        <a href="{% url 'student_list1' %}">cancel</a>
+    </form>
+</body>
+</html>
